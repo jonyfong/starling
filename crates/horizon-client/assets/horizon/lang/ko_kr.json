@@ -1960,5 +1960,9 @@
   "starling.launcher.could_not_create_the_game_folder": "게임 폴더를 만들 수 없습니다.",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "게임 외형을 준비할 수 없습니다.",
   "starling.launcher.cape_912": "망토",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ 폴더",
+  "starling.launcher.plus_import": "+ 가져오기",
+  "starling.launcher.plus_import_cape_png": "+ 케이프 PNG 가져오기",
+  "starling.launcher.plus_import_skin_png": "+ 스킨 PNG 가져오기"
 }
