@@ -1960,5 +1960,9 @@
   "starling.launcher.could_not_create_the_game_folder": "无法创建游戏文件夹。",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "无法准备游戏外观。",
   "starling.launcher.cape_912": "披风",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ 新建文件夹",
+  "starling.launcher.plus_import": "+ 导入",
+  "starling.launcher.plus_import_cape_png": "+ 导入披风 PNG",
+  "starling.launcher.plus_import_skin_png": "+ 导入皮肤 PNG"
 }
