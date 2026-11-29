@@ -2155,5 +2155,9 @@
   "starling.launcher.could_not_create_the_game_folder": "Не удалось создать папку игры.",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "Не удалось подготовить внешний вид игры.",
   "starling.launcher.cape_912": "Плащ",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ Папка",
+  "starling.launcher.plus_import": "+ Импорт",
+  "starling.launcher.plus_import_cape_png": "+ Импорт PNG плаща",
+  "starling.launcher.plus_import_skin_png": "+ Импорт PNG скина"
 }
