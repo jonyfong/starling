@@ -2507,5 +2507,9 @@
   "starling.launcher.could_not_create_the_game_folder": "Could not create the game folder.",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "Could not prepare the game's appearance.",
   "starling.launcher.cape_912": "Cape",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ Folder",
+  "starling.launcher.plus_import": "+ Import",
+  "starling.launcher.plus_import_cape_png": "+ Import Cape PNG",
+  "starling.launcher.plus_import_skin_png": "+ Import Skin PNG"
 }
