@@ -1960,5 +1960,9 @@
   "starling.launcher.could_not_create_the_game_folder": "ゲームフォルダを作成できませんでした。",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "ゲームの外観を準備できませんでした。",
   "starling.launcher.cape_912": "ケープ",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "＋フォルダー",
+  "starling.launcher.plus_import": "＋インポート",
+  "starling.launcher.plus_import_cape_png": "＋ケープ PNG をインポート",
+  "starling.launcher.plus_import_skin_png": "＋スキン PNG をインポート"
 }
