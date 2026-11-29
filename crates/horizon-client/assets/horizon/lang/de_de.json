@@ -1851,8 +1851,8 @@
   "starling.launcher.local_skin_png_tap_to_equip": "Lokaler Skin-PNG · Zum Ausrüsten tippen",
   "starling.launcher.no_custom_capes_in_your_gallery_yet": "Noch keine eigenen Umhänge in Ihrer Galerie",
   "starling.launcher.no_custom_skins_in_your_gallery_yet": "Noch keine eigenen Skins in Ihrer Galerie",
-  "starling.launcher.tap_import_cape_png_above_to_add_a_64_32_cape_te": "Tippen Sie oben auf „+ Import Cape PNG“, um eine 64×32-Umhangtextur von Ihrem Gerät hinzuzufügen.",
-  "starling.launcher.tap_import_skin_png_above_to_add_a_64_64_skin_te": "Tippen Sie oben auf „+ Import Skin PNG“, um eine 64×64-Skin-Textur von Ihrem Gerät hinzuzufügen.",
+  "starling.launcher.tap_import_cape_png_above_to_add_a_64_32_cape_te": "Tippen Sie oben auf „+ Umhang-PNG importieren“, um eine 64×32-Umhangtextur von Ihrem Gerät hinzuzufügen.",
+  "starling.launcher.tap_import_skin_png_above_to_add_a_64_64_skin_te": "Tippen Sie oben auf „+ Skin-PNG importieren“, um eine 64×64-Skin-Textur von Ihrem Gerät hinzuzufügen.",
   "starling.launcher.clear_local_cape_override": "Lokale Umhang-Überschreibung entfernen",
   "starling.launcher.reset_to_default_appearance_locally": "Lokal auf Standard-Aussehen zurücksetzen",
   "starling.launcher.use_cloud_appearance": "Cloud-Aussehen verwenden",
@@ -1966,5 +1966,9 @@
   "starling.launcher.could_not_create_the_game_folder": "Der Spielordner konnte nicht erstellt werden.",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "Das Aussehen des Spiels konnte nicht vorbereitet werden.",
   "starling.launcher.cape_912": "Umhang",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ Ordner",
+  "starling.launcher.plus_import": "+ Importieren",
+  "starling.launcher.plus_import_cape_png": "+ Umhang-PNG importieren",
+  "starling.launcher.plus_import_skin_png": "+ Skin-PNG importieren"
 }
