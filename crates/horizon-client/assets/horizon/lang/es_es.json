@@ -1960,5 +1960,9 @@
   "starling.launcher.could_not_create_the_game_folder": "No se pudo crear la carpeta del juego.",
   "starling.launcher.could_not_prepare_the_game_s_appearance": "No se pudo preparar la apariencia del juego.",
   "starling.launcher.cape_912": "Capa",
-  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR"
+  "starling.launcher.cargo_manifest_dir": "CARGO_MANIFEST_DIR",
+  "starling.launcher.plus_folder": "+ Carpeta",
+  "starling.launcher.plus_import": "+ Importar",
+  "starling.launcher.plus_import_cape_png": "+ Importar PNG de capa",
+  "starling.launcher.plus_import_skin_png": "+ Importar PNG de skin"
 }
